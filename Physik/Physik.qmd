@@ -1,0 +1,113 @@
+---
+title: "Quantencomputer"
+lang: de
+author: "Julius Hanß"
+date: today
+format: revealjs
+slide-number: c
+incremental: true
+date-format: DD.MM.YYYY
+margin: 0.1
+width: 1280
+height: 720
+---
+
+# Was ist ein Quant?
+
+## Ein Quant ist:
+*  ein Objekt, das durch einen Zustandswechsel in einem System mit mathematisch diskreten Werten einer physikalischen Größe erzeugt wird.
+*  Beispiel: Photon, Gluon
+
+## Superposition
+![Von xkcd, https://xkcd.com/45/](schrodinger.jpg)
+
+*  Schrödingers Katze
+*  Mehrere Zustände Gleichzeitig
+*  Erst nach der Messung ein konkreter Zustand
+*  Zwei verschiedene physikalischen Größen können nicht gleichzeitig gemessen werden.
+
+## Entanglement/Quantenverschränkung
+*  Entfernte Wechselwirkung von zwei Teilchen
+*  Spin: Eigendrehimpuls von Teilchen
+*  Gesamtsystem wird gemessen nicht einzele Teilchen
+
+# Geschichte von Quantencomputern
+
+## Feynman
+*  1959 talk, "There's Plenty of Room at the Bottom"
+*  1981 lecture, "Simulating Physics with Computers"
+
+::: {.fragment}
+"And I'm not happy with all the analyses that go with just the classical theory, because nature isn't classical, dammit, and if you want to make a simulation of nature, you'd better make it quantum mechanical, and by golly it's a wonderful problem, because it doesn't look so easy."
+:::
+
+## Shor-Algorithmus
+*  Peter Shor
+*  1994 talk, 35th Annual Symposium on Foundations of Computer Science.
+*  Primfaktorzerlegung
+*  Mathematischer Beweis dass der Quantencomputer schneller und mit weniger Qubits als ein Klassicher Computer Bits brauch, eine Primfaktorzerlegung durch führen kann. 
+*  Warum ist das ein Problem für die Kryptographie?
+
+## Proof of Concept
+*  1995 Experimenteller Beweis eines Quantencomputers von Peter Zoller, Juan Ignacio Cirac Sasturain
+*  Paul-Falle 
+
+::: {.fragment}
+![Von Jan Pavelka - Eigenes Werk, CC BY 4.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/64338869](Paul_quadrupole_trap.jpeg){ height="300"}
+:::
+
+## Cloud-based quantum computing
+*  IBM 2016, erster Quantencomputer über Cloud-based computing öffentlich zugänglich
+*  Einfaches nutzen für Forschungszwecke
+
+::: {.fragment}
+![https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/11/interior_of_ibm_s_quantum_computer/22347919-1-eng-GB/Interior_of_IBM_s_quantum_computer_pillars.jpg
+](esa_Interior_of_IBM_s_quantum_computer_pillars.jpg){height="300"}
+:::
+
+# Qubits
+
+## Unterschied zwischen Bits und Qubits?
+![Von Quarks https://www.quarks.de/technik/faq-so-funktioniert-ein-quantencomputer/](Quantencomputer_BIT-versus-QUBIT_V2-01.jpg)
+
+
+## Herstellung von Qubits
+*  Ion
+   *  Paul-Falle
+   *  informations Gewinnung durch Spin
+   *  einfach aufzubewahren (geht in Raumtemperatur)
+*  Photon
+   *  informations Gewinnung z.B. durch Polarization
+   *  Beweglich
+   *  Gut zur Kommunikation
+
+# Realisierung
+
+## Probleme
+*  Interference
+   * Wellen Stören sich gegenseitig
+*  Fehlerquoten korrektur
+
+## Quantenregister + Quantengatter
+*  zusammen spiel zwischen qubits
+*  technische umsetzung
+
+## DiVincenzo-Kriterien
+
+
+# Ausblick
+
+## Aktuelle Quantencomputer
+*  Größter Quantencomputer 6.100 Qubits
+*  Einsetzungs Möglichkeiten
+   *  Simulationen der Natur
+
+# Literatur
+1. Quantum computing
+Roman Rietsche1 · Christian Dremel2 · Samuel Bosch3 · Léa Steinacker4 · Miriam Meckel5 · Jan‑Marco Leimeister
+
+2. Assessing the Benefits and Risks of Quantum Computers Travis L. Scholten∗1, Carl J. Williams2, Dustin Moody3, Michele Mosca4,5,6, William “whurley” Hurley7, William J. Zeng8,9, Matthias Troyer10, and Jay M. Gambetta1
+
+3. https://www.quarks.de/technik/faq-so-funktioniert-ein-quantencomputer/
+
+# Fragen
